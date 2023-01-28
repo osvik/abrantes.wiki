@@ -8,9 +8,15 @@ This is the simplest setup to be able to do experiments with Abrantes in your we
 
 First get your Google Analytics 4 ID. Should be something like for example G-XXXXXXXXXX. You can obtain this ID in Admin > Property > Data streams > Your website data stream > Measurement ID
 
-## In the `head`
+## In the `<head>`
 
-This script must be in the `<head>`. Replace `[ANALYTICS_ID]` bellow by your Google Analytics 4 ID.
+First add a link to `Abrantes.js` or even better to a minified version of it `Abrantes.min.js`
+
+```html
+<script src="Abrantes.min.js"></script>
+```
+
+This script must also be in the `<head>`. Replace `[ANALYTICS_ID]` bellow by your Google Analytics 4 ID.
 
 ```html
 <script async src="https://www.googletagmanager.com/gtag/js?id=[ANALYTICS_ID]"></script>
@@ -24,3 +30,19 @@ This script must be in the `<head>`. Replace `[ANALYTICS_ID]` bellow by your Goo
     };
 </script>
 ```
+
+Please note that the usual gtag config it's not there, it will go near the closing `</body` tag. However if you use params in the gtag config they should go here instead.
+
+## Just before the `</body>` tag
+
+Add the script bellow just before the closing body tag in your html. Replace `[ANALYTICS_ID]` by your Google Analytics 4 ID.
+
+```html
+<script>
+    gtag('config', '[ANALYTICS_ID]', window.gtagParams);
+</script>
+```
+
+If you use [config parameters](https://developers.google.com/tag-platform/gtagjs/reference#config) in your gtag config they should go in the head section as described above.
+
+Note: If you need to insert the gtag config script in a JavaScript file instead of in the html that's fine. It works as well as long as the script is called just before the `</body>`tag.  You may need this if you use [Google Consent Mode](https://developers.google.com/tag-platform/devguides/consent) and cookie management or if you use other custom dimensions that are dynamically calculated.
