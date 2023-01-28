@@ -94,3 +94,14 @@ The line above persists the variant during a visit to the website. If you want t
 ## Tracking user behavior
 
 Finally you'll need to track user behavior to know which variant is the best. Abrantes uses Google Analytics 4 custom dimensions to record everything. 
+
+1. Go to your Google Analytics 4 account
+2. Go to Admin
+3. Go to property > Custom definitions 
+4. Click "Create custom dimensions"
+5. Fill the form as described bellow:
+
+- Dimension name: A short name about your experiment, for example "Font size experiment"
+- Scope: Event (important)
+- Description: A sentence to remind you about the experiment latter
+- Event parameter: A word, can use underscore. Take note of this, as you going to use it. let's use `my_design_experiment` 
