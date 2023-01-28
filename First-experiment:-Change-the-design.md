@@ -39,3 +39,34 @@ Now we'll add the css for the two variants to the page. As Abrantes will add a c
 
 Please note the CSS can be in a .css file linked inside the `<head>`. This makes a lot of sense for CSS that's being applied to many pages or for larger changes in CSS. CSS can become larger specially if you use media queries to experiment with specific design for certain screen sizes or types of device.
 
+## The JavaScript
+
+Use JavaScript to control all about the experiment. Let’s go trough each line/block and explain it. Just like the css, JavaScript can be inserted in the html or in a separate .js file.
+
+First we create an object to configure and control the experiment. It can be named anything you want, as long as it does not conflict with other objects in your page. In this example let's name it `MyDesginExperiment`
+
+```javascript
+var MyDesginExperiment = Object.create(Abrantes);
+```
+
+Now we need to define how what each variant does. Each variant is defined by a JavaScript function in an array.
+
+```javascript
+MyDesginExperiment.variants = [
+
+    // Original
+    function () {
+    },
+
+    // Variant 1
+    function () {
+    },
+
+    // Variant 2
+    function () {
+    },
+
+];
+```
+
+Please note that in this example all changes are defined only in the css, so all you need is an empty function for each variant, including the original.
