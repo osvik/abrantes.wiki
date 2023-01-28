@@ -46,3 +46,7 @@ Add the script bellow just before the closing body tag in your html. Replace `[A
 If you use [config parameters](https://developers.google.com/tag-platform/gtagjs/reference#config) in your gtag config they should go in the head section as described above.
 
 Note: If you need to insert the gtag config script in a JavaScript file instead of in the html that's fine. It works as well as long as the script is called just before the `</body>`tag.  You may need this if you use [Google Consent Mode](https://developers.google.com/tag-platform/devguides/consent) and cookie management or if you use other custom dimensions that are dynamically calculated.
+
+## Conclusion
+
+Adding Abrantes to your entire website should be quite straightforward, specially if you already use Google Analytics 4 and do the web analytics tracking with `gtag`.
