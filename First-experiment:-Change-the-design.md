@@ -105,3 +105,9 @@ Finally you'll need to track user behavior to know which variant is the best. Ab
 - Scope: Event (important)
 - Description: A sentence to remind you about the experiment latter
 - Event parameter: A word, can use underscore. Take note of this, as you going to use it. let's use `my_design_experiment` 
+
+Add the tracking code to the experiment pages:
+
+```javascript
+MyDesginExperiment.track("my_design_experiment");
+```
