@@ -2,6 +2,8 @@ After you have [set up your site to do experiments with Abrantes](https://github
 
 In this first experiment we'll have a page with a header and a paragraph. We want to test what happens if we increase or decrease the text size. For this we'll create two variants: variant-1 with bigger text and variant-2 with smaller text.
 
+## The html and the css
+
 First the html is:
 
 ```html
@@ -13,7 +15,7 @@ First the html is:
     cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
 ```
 
-Now we'll add the CSS for the two variants to the page. As Abrantes will add a class name to the `<body>` tag identifying the variant, the CSS is:
+Now we'll add the css for the two variants to the page. As Abrantes will add a class name to the `<body>` tag identifying the variant, the CSS is:
 
 ```html
 <style>
@@ -34,3 +36,6 @@ Now we'll add the CSS for the two variants to the page. As Abrantes will add a c
     }
 </style>
 ```
+
+Please note the CSS can be in a .css file linked inside the `<head>`. This makes a lot of sense for CSS that's being applied to many pages or for larger changes in CSS. CSS can become larger specially if you use media queries to experiment with specific design for certain screen sizes or types of device.
+
