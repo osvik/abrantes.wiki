@@ -111,3 +111,5 @@ Add the tracking code to the experiment pages:
 ```javascript
 MyDesginExperiment.track("my_design_experiment");
 ```
+
+**[See the code in the full example](https://github.com/osvik/abrantes/blob/main/examples/design-experiment-1.html)**
