@@ -1,3 +1,5 @@
+After you have [set up your site to do experiments with Abrantes](https://github.com/osvik/abrantes/wiki/Simple-setup-with-Google-Analytics-4), you can start your first experiment. This will help you to start understanding how Abrantes works.
+
 In this first experiment we'll have a page with a header and a paragraph. We want to test what happens if we increase or decrease the text size. For this we'll create two variants: variant-1 with bigger text and variant-2 with smaller text.
 
 First the html is:
