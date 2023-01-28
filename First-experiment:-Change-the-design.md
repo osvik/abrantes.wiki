@@ -70,3 +70,9 @@ MyDesginExperiment.variants = [
 ```
 
 Please note that in this example all changes are defined only in the css, so all you need is an empty function for each variant, including the original.
+
+Next we'll assign a variant to the user in this experiment. If the user was not engaged in this experiment a new random variant is assigned. If it was Abrantes will assign the same variant as before. In the parameter you'll create the experiment id, that should be unique for every experiment in your website. Repeating experiment ids may cause issues.
+
+```javascript
+MyDesginExperiment.assignVariant("MyDesginExp");
+```
