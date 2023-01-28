@@ -1,0 +1,34 @@
+In this first experiment we'll have a page with a header and a paragraph. We want to test what happens if we increase or decrease the text size. For this we'll create two variants: variant-1 with bigger text and variant-2 with smaller text.
+
+First the html is:
+
+```html
+<h1>Lorem ipsum</h1>
+
+<p>Consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
+    veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor
+    in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat
+    cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+```
+
+Now we'll add the CSS for the two variants to the page. As Abrantes will add a class name to the `<body>` tag identifying the variant, the CSS is:
+
+```html
+<style>
+    .variant-1 h1 {
+        font-size: 2.5rem;
+    }
+
+    .variant-1 p {
+        font-size: 1.5rem;
+    }
+
+    .variant-2 h1 {
+        font-size: 1.7rem;
+    }
+
+    .variant-2 p {
+        font-size: 0.8rem;
+    }
+</style>
+```
