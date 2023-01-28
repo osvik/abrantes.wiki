@@ -76,3 +76,21 @@ Next we'll assign a variant to the user in this experiment. If the user was not 
 ```javascript
 MyDesginExperiment.assignVariant("MyDesginExp");
 ```
+
+Next we'll render the variant with:
+
+```javascript
+MyDesginExperiment.renderVariant();
+```
+In most cases you'll want to assign and render the variant as soon as possible, but not always. Abrantes gives you the control.
+
+Almost always you'll want the user to see the same variant if it reloads the page or returns to the same page latter. Also if your conversion page is different from the test page, you'll want to persist the variant of the same experiment across pages. So you should add:
+
+```javascript
+MyDesginExperiment.persist("session");
+```
+The line above persists the variant during a visit to the website. If you want to persist it when the user returns to the site latter, use `user`instead of `session`.
+
+## Tracking user behavior
+
+Finally you'll need to track user behavior to know which variant is the best. Abrantes uses Google Analytics 4 custom dimensions to record everything. 
