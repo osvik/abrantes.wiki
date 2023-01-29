@@ -19,19 +19,19 @@ Now we'll add the css for the two variants to the page. As Abrantes will add a c
 
 ```html
 <style>
-    .variant-1 h1 {
+    .MyDesginExp-1 h1 {
         font-size: 2.5rem;
     }
 
-    .variant-1 p {
+    .MyDesginExp-1 p {
         font-size: 1.5rem;
     }
 
-    .variant-2 h1 {
+    .MyDesginExp-2 h1 {
         font-size: 1.7rem;
     }
 
-    .variant-2 p {
+    .MyDesginExp-2 p {
         font-size: 0.8rem;
     }
 </style>
