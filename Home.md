@@ -4,3 +4,4 @@ This wiki will document how to set up and use Abrantes.
 
 - [Simple setup with Google Analytics 4](https://github.com/osvik/abrantes/wiki/Simple-setup-with-Google-Analytics-4)
 - [First experiment: Change the design](https://github.com/osvik/abrantes/wiki/First-experiment:-Change-the-design)
+- [Defer JavaScript and jQuery](https://github.com/osvik/abrantes/wiki/Defer-JavaScript-and-jQuery)
