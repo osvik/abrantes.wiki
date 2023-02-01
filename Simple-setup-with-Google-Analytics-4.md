@@ -10,10 +10,10 @@ First get your Google Analytics 4 ID. Should be something like for example G-XXX
 
 ## In the `<head>`
 
-First add a link to `Abrantes.js` or even better to a minified version of it `Abrantes.min.js`
+First add a link to `AbrantesPlus.js` or even better to a minified version of it `AbrantesPlus.min.js`
 
 ```html
-<script src="Abrantes.min.js"></script>
+<script src="AbrantesPlus.min.js"></script>
 ```
 
 This script must also be in the `<head>`. Replace `[ANALYTICS_ID]` bellow by your Google Analytics 4 ID.
