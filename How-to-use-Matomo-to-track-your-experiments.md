@@ -33,3 +33,5 @@ MyTest.track(1);
 ```
 
 **Look at the [Matomo example](https://github.com/osvik/abrantes/blob/main/examples/matomo.html) for more information.**
+
+**Note**: The current [Matomo plugin](https://github.com/osvik/abrantes/blob/main/plugins/matomo.js) can't be used at the same time as the [Google Analytics 4 plugin](https://github.com/osvik/abrantes/blob/main/plugins/ga4-gtag.js), so with this plugins you can't track a page with GA4 and Matomo at the same time. I'm assuming that if you are using Matomo you will not want to use GA4. And adding too many trackers ads bloat to the page. If you need to use both GA4 and Matomo at the same time, you can quickly [create a custom plugin](https://github.com/osvik/abrantes/wiki/Plugins) that does that.
