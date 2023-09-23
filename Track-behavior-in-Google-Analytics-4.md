@@ -1,0 +1,1 @@
+With Abrantes you can track in Google Analytics 4 not only the variants that convert better, you can track all user behavior in all pages in an experiment. All you need is that a GA event is triggered in a page. This includes [automatically collected events](https://support.google.com/analytics/answer/9234069).
