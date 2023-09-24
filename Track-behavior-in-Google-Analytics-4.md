@@ -10,4 +10,20 @@ First you'll need a **custom dimension to track the experiment results**. You'll
 - Event parameter should be for example "experiment_1". You should name it lowercase and snake case as in this example.
 - Click save and done
 
+Now to store data in this custom dimension your experiment should use:
+
+```javascript
+MyTest.track("experiment_1");
+```
+Please note "MyTest" is an example and should match the name used to create the object in the previous line:
+
+```javascript
+var MyTest = Object.create(Abrantes);
+```
+
+That's it, now Abrantes can store all behaviors in Google Analytics 4 and it's time to create reports.
+
+## Creating reports in Google Analytics 4
+
+Please note that GA4 does not allow you to access data about the current day and in some cases it will take more than 24h until the full data is available.
 
