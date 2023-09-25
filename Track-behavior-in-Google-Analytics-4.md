@@ -27,6 +27,8 @@ That's it, now Abrantes can store all behaviors in Google Analytics 4 and it's t
 
 Please note that GA4 does not allow you to access data about the current day and in some cases it will take more than 24h until the full data is available. It's easier if you do the report at least 24h after starting the experiment, as you'll be able to see how data is presented.
 
+### Free form explorations
+
 - Go to explorations and create a new exploration. Give it a descriptive name.
 - Add the event name and your experiment 1 dimension to dimensions
 - As a metric use the event count
@@ -47,3 +49,15 @@ On the page views tab:
 On the conversions tab it's the same, but instead of page_view you use the conversion event. If that event has to happen in a specific page or pages use the "Page path and screen class" filter.
 
 Please note that if for some reason the page_view and your usual conversion event don't work or lead to misleading results, you can always create Google Analytics custom events, either to mark that a user has entered the experiment or that it has converted.
+
+### Funnel explorations
+
+Funnels can measure users and sequences of events, and are ideal to measure an AB test. With Abrantes you can create multiple funnels focusing on different aspects of the experiment.
+
+- The dimensions should be event name and the dimension used to measure the experiment, for example "Experiment 1"
+- Technique: funnel exploration
+- Visualization: standard funnel
+- Steps: usually the first is page_view and the last the conversion event
+- Breakdown is the dimension used for the test. In this example "Experiment 1"
+- Finally as a filter you should use that your dimension (for example "Experiment 1") contains the assignVariant parameter.
+
