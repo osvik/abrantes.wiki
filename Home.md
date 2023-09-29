@@ -7,5 +7,9 @@ This wiki will document how to set up and use Abrantes.
 - [First experiment: Change the design](https://github.com/osvik/abrantes/wiki/First-experiment:-Change-the-design)
 - [Defer JavaScript and jQuery](https://github.com/osvik/abrantes/wiki/Defer-JavaScript-and-jQuery)
 - [Plugins](https://github.com/osvik/abrantes/wiki/Plugins)
+
+### Using Abrantes with other tools
+
 - [How to use Matomo to track your experiments](https://github.com/osvik/abrantes/wiki/How-to-use-Matomo-to-track-your-experiments)
+- [Track behavior in Mixpanel](https://github.com/osvik/abrantes/wiki/Track-behavior-in-Mixpanel)
 
