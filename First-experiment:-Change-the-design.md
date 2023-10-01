@@ -71,11 +71,16 @@ MyDesginExperiment.variants = [
 
 Please note that in this example all changes are defined only in the css, so all you need is an empty function for each variant, including the original.
 
-Next we'll assign a variant to the user in this experiment. If the user was not engaged in this experiment a new random variant is assigned. If it was Abrantes will assign the same variant as before. In the parameter you'll create the experiment id, that should be unique for every experiment in your website. Repeating experiment ids may cause issues.
+Next we'll assign a variant to the user in this experiment. If the user was not engaged in this experiment a new random variant is assigned. If it was Abrantes will assign the same variant as before. 
+
+- In the first parameter you'll create the experiment id, that should be unique for every experiment in your website. Repeating experiment ids may cause issues.
+- The second parameter is the traffic allocation and must be a number between 0 and 1. If it's 1, all users should be included in the experiment. If it's 0.5, half of the users should be included.
 
 ```javascript
-MyDesginExperiment.assignVariant("MyDesginExp");
+MyDesginExperiment.assignVariant("MyDesginExp", 1);
 ```
+
+
 
 Next we'll render the variant with:
 
