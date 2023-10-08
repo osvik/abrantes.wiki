@@ -12,3 +12,18 @@ MyTest.hotjar();
 ```
 
 See the [Hotjar example](https://github.com/osvik/abrantes/blob/main/examples/hotjar.html) for more information.
+
+## GDPR compliance
+
+The plugin will work if Hotjar is loaded and if it's called as described above. The way GDPR works is that you should only load the Hotjar script if/after user acceptance.
+
+Because often user acceptance happens after the page has already loaded you should configure the user acceptance events, like for example:
+
+```javascript
+// Hotjar
+MyTest.settings.hotjar.triggerEvents = ["load", "cookies:accept", "cookies:acceptall", "cookies:ok"];
+```
+
+This will make Abrantes try to tag the user, after any the 4 DOM events above.
+
+Of course this should happen before `MyTest.hotjar();`
