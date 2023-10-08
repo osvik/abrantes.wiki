@@ -15,9 +15,9 @@ See the [Hotjar example](https://github.com/osvik/abrantes/blob/main/examples/ho
 
 ## GDPR compliance
 
-The plugin will work if Hotjar is loaded and if it's called as described above. The way GDPR works is that you should only load the Hotjar script if/after user acceptance.
+The plugin will work if Hotjar is loaded and if it's called as described above. The way GDPR works is that you should only load the Hotjar script if/after the user has accepted cookies+tracking. Please note that this may not be available in all Hotjar tracking methods.
 
-Because often user acceptance happens after the page has already loaded you should configure the user acceptance events, like for example:
+Because often user acceptance happens after the page has already loaded you should configure the user acceptance DOM events, like for example:
 
 ```javascript
 // Hotjar
