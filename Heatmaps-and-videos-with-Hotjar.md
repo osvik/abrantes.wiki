@@ -27,3 +27,5 @@ MyTest.settings.hotjar.triggerEvents = ["load", "cookies:accept", "cookies:accep
 This will make Abrantes try to tag the user, after any the 4 DOM events above.
 
 Of course this should happen before `MyTest.hotjar();`
+
+**If you need to comply with GDPR and you can't ensure that only the users who gave explicit consent are tracked, do not use Hotjar!**
