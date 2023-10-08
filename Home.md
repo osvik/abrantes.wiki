@@ -13,4 +13,4 @@ This wiki will document how to set up and use Abrantes.
 
 - [How to use Matomo to track your experiments](https://github.com/osvik/abrantes/wiki/How-to-use-Matomo-to-track-your-experiments)
 - [Track behavior in Mixpanel](https://github.com/osvik/abrantes/wiki/Track-behavior-in-Mixpanel)
-
+- [Heatmaps and videos with Hotjar](https://github.com/osvik/abrantes/wiki/Heatmaps-and-videos-with-Hotjar)
