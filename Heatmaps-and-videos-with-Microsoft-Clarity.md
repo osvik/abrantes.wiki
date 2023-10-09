@@ -1,0 +1,1 @@
+Just like with Hotjar, you can use the Microsoft Clarity tool. To view heat maps, recordings and basic web analytics.
