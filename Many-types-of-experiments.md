@@ -1,0 +1,4 @@
+- **AB/n** in one or more pages. This is the simplest and more usual type of experiment.
+- **Multivariate** in one or more pages - Run more than one experiment on the same page(s). Run an analysis to find the best combination.
+- Page **redirects** (one url) or redirect rules (many urls).
+- **Cross-site experiments** - Your landing pages are in one domain and the conversion pages in another domain? You can do cross site experiments (including multivariate).
