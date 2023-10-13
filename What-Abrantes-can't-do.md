@@ -4,4 +4,4 @@
 
 - **No statistical significance calculator** - It's very important that you use it, but there's many free ones available. I use [this one ](https://abtestguide.com/calc/) as it allows me to share a URL with the results with the team.
 
-- **It doesn't work with Google Tag Manager yet!** - This is something that I want to develop in the future, but for now it works in rare occasions and it's not tested/documented.
+- **It doesn't work with Google Tag Manager yet!** - It is possible to make Abrantes work with Google Tag Manager! I’m working on a plugin for GTM but it will take a while until it's ready, as this is not a priority for me. The plugin is almost finished but testing, documenting and making it work with GTM+GA4 will require some hacks and maybe to change the usual triggers of other events. Then someone has to spend many hours documenting it, so others can use it. If you want to work on this I can publish the git branch with the plugin. Just let me know in the [discussions](https://github.com/osvik/abrantes/discussions).
