@@ -9,6 +9,7 @@ This wiki will document how to set up and use Abrantes.
 - [Defer JavaScript and jQuery](https://github.com/osvik/abrantes/wiki/Defer-JavaScript-and-jQuery)
 - [Plugins](https://github.com/osvik/abrantes/wiki/Plugins)
 - [What Abrantes can't do](https://github.com/osvik/abrantes/wiki/What-Abrantes-can't-do)
+- [Using Abrantes with a tag management solution](https://github.com/osvik/abrantes/wiki/Using-Abrantes-with-a-tag-management-solution)
 
 ### Using Abrantes with other tools
 
