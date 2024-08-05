@@ -3,5 +3,3 @@
 - **No multi-armed bandit** -  Often it's not recommended due to lack of statistical rigor. You can increase or decrease the percentage of users allocated to the experiment during the experiment. It's not the same thing as [MAB](https://en.wikipedia.org/wiki/Multi-armed_bandit), but it can help managing risks.
 
 - **No statistical significance calculator** - It's very important that you use it, but there's many free ones available. I use [this one ](https://abtestguide.com/calc/) as it allows me to share a URL with the results with the team.
-
-- **It doesn't work with Google Tag Manager yet!** - It is possible to make Abrantes work with Google Tag Manager! I’m working on a plugin for GTM but it will take a while until it's ready, as this is not a priority for me. The plugin is almost finished but testing, documenting and making it work with GTM+GA4 will require some hacks and maybe to change the usual triggers of other events. Then someone has to spend many hours documenting it, so others can use it. If you want to work on this I can publish the git branch with the plugin. Just let me know in the [discussions](https://github.com/osvik/abrantes/discussions).
