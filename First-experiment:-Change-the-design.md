@@ -94,7 +94,7 @@ Almost always you'll want the user to see the same variant if it reloads the pag
 ```javascript
 MyDesginExperiment.persist("session");
 ```
-The line above persists the variant during a visit to the website. If you want to persist it when the user returns to the site latter, use `user`instead of `session`.
+The line above persists the variant during a visit to the website. If you want to persist it when the user returns to the site latter, use `user`instead of `session`. You can also use `cookie` to store it as cookie that expires in 7 days.
 
 ## Tracking user behavior
 
