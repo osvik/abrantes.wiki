@@ -11,3 +11,6 @@ MyTest.assignVariant("MyTest", 1, () => {
 Possible usage:
 - Do the experiment only if the user has a certain browser language
 - Do the experiment only if the user has a small (mobile) screen: `return window.innerWidth < 768;`
+- Do the experiment only if there's certain utms in the URL
+
+Generally it's advisable to do the experiment for all audiences. If an experiment is too risky do it to a sample of the audience modifying the `1` (trafficAllocation) in the function call to a fraction of 1.
