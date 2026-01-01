@@ -3,6 +3,7 @@ This wiki will document how to set up and use Abrantes.
 ## List of pages:
 
 - **[Using Abrantes with a tag management solution](https://github.com/osvik/abrantes/wiki/Using-Abrantes-with-a-tag-management-solution)** If you use Google Tag Manager or another compatible TM, start here.
+- **[Browser extension](https://github.com/osvik/abrantes/wiki/Browser-extension)** - To check if your Abrantes is properly configured.
 - [Simple setup with Google Analytics 4](https://github.com/osvik/abrantes/wiki/Simple-setup-with-Google-Analytics-4)
 - [Track behavior in Google Analytics 4](https://github.com/osvik/abrantes/wiki/Track-behavior-in-Google-Analytics-4)
 - [First experiment: Change the design](https://github.com/osvik/abrantes/wiki/First-experiment:-Change-the-design)
