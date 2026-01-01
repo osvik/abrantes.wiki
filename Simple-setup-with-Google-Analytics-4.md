@@ -1,3 +1,5 @@
+**IMPORTANT:** Please note many websites use Google Analytics 4 from **Google Tag Manager**. In this case you should use the [add to dataLayer example](https://github.com/osvik/abrantes/blob/main/examples/add2DL.html) instead.
+
 This is the simplest setup to be able to do experiments with Abrantes in your website. You can **add it to all pages of your website** but, if you can't or don't want to, it should be at least in any page where:
 
 - The user enters the experiment
