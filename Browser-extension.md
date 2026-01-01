@@ -1,0 +1,3 @@
+You can use a browser extension to check if Abrantes is properly configured while you develop your experiments. The extension detects the events dispatched by Abrantes and reports them. It will work with Abrantes 1.0+
+
+Go to the [Abrantes checker extension](https://github.com/osvik/abrantes-checker-extension) repository and follow the instructions in the README for Chrome and Firefox compatible browsers.
