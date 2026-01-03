@@ -13,3 +13,8 @@ You can inspect the `dataLayer` array at any moment to understand the behavior o
 - Create the Data Layer variable `DLV - ab_test_data` with the Data Layer Variable Name `ab_test_data`
 - Create the Data Layer variable `DLV - experiment_name` with the Data Layer Variable Name `experiment_name`
 - Create the Data Layer variable `DLV - variant_name` with the Data Layer Variable Name `variant_name`
+
+### 2. Create a trigger
+
+- Create the trigger `Event is run_ab_test` as a custom event with the event name `run_ab_test`.
+
