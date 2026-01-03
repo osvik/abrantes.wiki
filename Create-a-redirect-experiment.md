@@ -1,6 +1,6 @@
 **Experimental**
 
-- Redirect experiments made with Abrantes must always use 100% of the traffic.
+- Redirect experiments made with Abrantes should use 100% of the traffic, as in the provided example. (However it's possible to use less traffic by using export and import and redirecting traffic to the original without importing.)
 - The best way to create a redirect experiment is to create an empty html page from **[this example](https://github.com/osvik/abrantes/tree/main/examples/redirect)**. Let's call it the entry URL.
 - This entry URL should be the landing page url for all the users.
 - The variants should not be linked directly, except from the entry URL. If they do, the experiment may give wrong results as it's likely the audience entering the experiment is not the same as the audience entering the pages directly.
