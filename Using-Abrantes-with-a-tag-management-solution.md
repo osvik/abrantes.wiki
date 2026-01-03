@@ -5,3 +5,11 @@ To have Abrantes working with a tag management solution use the [plugin add2DL](
 By default Abrantes will push the event `run_ab_test`with the `ab_test_data` propriety, but this can be overridden by the settings `yourTest.settings.dataLayer.eventName` and `yourTest.settings.dataLayer.customDimension`. Overriding the settings is useful if you want to run more than an experiment in the same page(s). 
 
 You can inspect the `dataLayer` array at any moment to understand the behavior or use the [tag assistant](https://tagassistant.google.com/) if you are using Google Tag Manager or Google Analytics. 
+
+## With Google Tag Manager
+
+### 1. Create the event variables
+
+- Create the Data Layer variable `DLV - ab_test_data` with the Data Layer Variable Name `ab_test_data`
+- Create the Data Layer variable `DLV - experiment_name` with the Data Layer Variable Name `experiment_name`
+- Create the Data Layer variable `DLV - variant_name` with the Data Layer Variable Name `variant_name`
