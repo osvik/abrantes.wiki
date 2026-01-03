@@ -18,3 +18,16 @@ You can inspect the `dataLayer` array at any moment to understand the behavior o
 
 - Create the trigger `Event is run_ab_test` as a custom event with the event name `run_ab_test`.
 
+### 3. Create a custom html tag to test it
+
+```html
+<script>
+    console.log("ab_test_data = {{DLV - ab_test_data}}");
+    console.log("experiment_name = {{DLV - experiment_name}}");
+    console.log("variant_name = {{DLV - variant_name}}");
+</script>
+```
+
+Make sure the firing trigger is Event is run_ab_test
+
+In a page with an experiment and the add2DL plugin you should see the logs above in your developer tools.
