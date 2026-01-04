@@ -9,7 +9,7 @@ This wiki will document how to set up and use Abrantes.
 - [First experiment: Change the design](https://github.com/osvik/abrantes/wiki/First-experiment:-Change-the-design)
 - [Create a redirect experiment](https://github.com/osvik/abrantes/wiki/Create-a-redirect-experiment)
 - [Defer JavaScript and jQuery](https://github.com/osvik/abrantes/wiki/Defer-JavaScript-and-jQuery)
-- [Plugins](https://github.com/osvik/abrantes/wiki/Plugins)
+- [Plugins](https://github.com/osvik/abrantes/wiki/Plugins) - How to select the plugins you need or build your own plugin.
 - [Only include in the test a user if it meets a condition](https://github.com/osvik/abrantes/wiki/Only-include-in-the-test-a-user-if-it-meets-a-condition)
 - [waitFor an element to load into the DOM before running the experiment](https://github.com/osvik/abrantes/wiki/waitFor-an-element-to-load-into-the-DOM-before-running-the-experiment)
 - [What Abrantes can't do](https://github.com/osvik/abrantes/wiki/What-Abrantes-can't-do)
