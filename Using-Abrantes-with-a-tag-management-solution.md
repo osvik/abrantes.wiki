@@ -16,7 +16,7 @@ You can inspect the `dataLayer` array at any moment to understand the behavior o
 
 ### 2. Create a trigger
 
-- Create the trigger `Event is run_ab_test` as a custom event with the event name `run_ab_test`.
+- Create the trigger `DL event is run_ab_test` as a custom event with the event name `run_ab_test`.
 
 ### 3. Create a custom html tag to test it
 
