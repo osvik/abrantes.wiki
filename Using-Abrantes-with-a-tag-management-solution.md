@@ -8,6 +8,11 @@ You can inspect the `dataLayer` array at any moment to understand the behavior o
 
 ## With Google Tag Manager
 
+You can use [this html page](https://github.com/osvik/abrantes/blob/main/examples/gtm-ga4.html) to test the following steps. Make sure you:
+
+1. Replace `GTM-M7XW88` by your own Google Tag Manager ID
+2. Edit `<script src="../AbrantesPlus.js"></script>` linking to your AbrantesPlus.js location.
+
 ### 1. Create the event variables
 
 - Create the Data Layer variable `DLV - ab_test_data` with the Data Layer Variable Name `ab_test_data`
@@ -28,6 +33,4 @@ You can inspect the `dataLayer` array at any moment to understand the behavior o
 </script>
 ```
 
-Make sure the firing trigger is Event is run_ab_test
-
-In a page with an experiment and the add2DL plugin you should see the logs above in your developer tools.
+In the example a page or in a page with an experiment and the add2DL plugin you should see the logs above in your developer tools.
