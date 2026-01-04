@@ -1,4 +1,6 @@
-**IMPORTANT:** Please note many websites use Google Analytics 4 from **Google Tag Manager**. In this case you should use the [add to dataLayer example](https://github.com/osvik/abrantes/blob/main/examples/add2DL.html) instead.
+**IMPORTANT:** 
+1. Many websites use Google Analytics 4 from **Google Tag Manager**. If this is your case you should read [Using Abrantes with a tag management solution](https://github.com/osvik/abrantes/wiki/Using-Abrantes-with-a-tag-management-solution) instead. 
+2. This is not the default way of using GA4 (because of window.gtagParams and that `gtag('config', '[ANALYTICS_ID]', window.gtagParams);` goes before the `</body>` tag instead of the `<head>`).
 
 This is the simplest setup to be able to do experiments with Abrantes in your website. You can **add it to all pages of your website** but, if you can't or don't want to, it should be at least in any page where:
 
