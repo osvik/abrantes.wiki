@@ -25,6 +25,8 @@ You can use [this html page](https://github.com/osvik/abrantes/blob/main/example
 
 ### 3. Create a custom html tag to test it
 
+I've named my tag "Console log experiment details"
+
 ```html
 <script>
     console.log("ab_test_data = {{DLV - ab_test_data}}");
@@ -33,4 +35,16 @@ You can use [this html page](https://github.com/osvik/abrantes/blob/main/example
 </script>
 ```
 
-In the example a page or in a page with an experiment and the add2DL plugin you should see the logs above in your developer tools.
+In the example a page or in a page with an experiment and the add2DL Abrantes plugin you should see the logs above in your developer tools.
+
+### 4. Inspect the page with the tag assistant
+
+With the [Google tag assistant](https://tagassistant.google.com/) check that:
+
+1. There's a "run_ab_test" event
+2. The variables in that event and the following events exist: DLV - ab_test_data, DLV - experiment_name and DLV - variant_name
+
+### 5. Next steps
+
+As you have checked that the setup with Google Tag Manager works, the next step is sending the information to your analytics software. I'm using both Google Analytics 4 and Mixpanel, so the documentation will include this two. It should work with other software as well, as long as it has custom events and custom dimensions.
+
