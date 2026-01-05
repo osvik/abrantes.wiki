@@ -37,6 +37,8 @@ I've named my tag "Console log experiment details"
 
 In the example a page or in a page with an experiment and the add2DL Abrantes plugin you should see the logs above in your developer tools.
 
+Use the trigger "DL event is run_ab_test" for this tag
+
 ### 4. Inspect the page with the tag assistant
 
 With the [Google tag assistant](https://tagassistant.google.com/) check that:
