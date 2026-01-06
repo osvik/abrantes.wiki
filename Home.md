@@ -6,6 +6,7 @@ This wiki will document how to set up and use Abrantes.
 - **[Browser extension](https://github.com/osvik/abrantes/wiki/Browser-extension)** - To check if your Abrantes is properly configured.
 - [Simple setup with Google Analytics 4](https://github.com/osvik/abrantes/wiki/Simple-setup-with-Google-Analytics-4)
 - [Track behavior in Google Analytics 4](https://github.com/osvik/abrantes/wiki/Track-behavior-in-Google-Analytics-4)
+- [Simple setup with Mixpanel](https://github.com/osvik/abrantes/wiki/Simple-setup-with-Mixpanel)
 - [First experiment: Change the design](https://github.com/osvik/abrantes/wiki/First-experiment:-Change-the-design)
 - [Create a redirect experiment](https://github.com/osvik/abrantes/wiki/Create-a-redirect-experiment)
 - [Defer JavaScript and jQuery](https://github.com/osvik/abrantes/wiki/Defer-JavaScript-and-jQuery)
