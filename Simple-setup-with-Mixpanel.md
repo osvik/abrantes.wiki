@@ -59,6 +59,25 @@ You can do your own analytics with the event and propriety described above. Basi
 
 Test your setup carefully before launching the experiment.
 
+## Using user proprieties
+
+If your website uses identify users in Mixpanel, with the `mixpanel.identify`tag, like this example:
+
+```javascript
+        mixpanel.identify('example_user_12345');
+```
+
+You can also store the experiment id and variant in the user's Mixpanel. The following example shows how to define the propriety from the experiment:
+
+```javascript
+        mixpanel.people.set({
+            'user_id_variant': MyTest.testId + "-" + MyTest.variant
+        });
+
+```
+
+See the [full Mixpanel example](https://github.com/osvik/abrantes/blob/main/examples/mixpanel.html) for more information.
+
 ## Conclusion
 
 Adding Abrantes to your entire website should be quite straightforward, specially if you already use Mixpanel and do the web analytics tracking with the tracking code.
